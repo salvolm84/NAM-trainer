@@ -15,6 +15,8 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BIN" "$APP/Contents/MacOS/NAMBatchTrainer"
 cp "$ROOT/Sources/NAMBatchTrainer/Resources/nam_worker.py" "$APP/Contents/Resources/"
+mkdir -p "$APP/Contents/Resources/Licenses"
+cp "$ROOT/LICENSE" "$APP/Contents/Resources/Licenses/LICENSE-NAM-Batch-Trainer.txt"
 if [[ -f "$ROOT/Sources/NAMBatchTrainer/Resources/AppIcon.icns" ]]; then
   cp "$ROOT/Sources/NAMBatchTrainer/Resources/AppIcon.icns" "$APP/Contents/Resources/"
 fi

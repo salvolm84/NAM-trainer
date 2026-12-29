@@ -119,3 +119,13 @@ during training and deleted afterwards, unless you turn on "Keep training files"
   gate, modulation or time-based effects, a drifting interface clock). Fix the capture, or enable
   *Ignore data checks* at your own risk.
 - **Engine problems**: Training → Training Engine… → Reinstall.
+
+## License
+
+NAM Batch Trainer is released under the [MIT License](LICENSE).
+
+Third-party components keep their own licenses and are not covered by it:
+
+- [nam-a2-vulkan-trainer](https://github.com/tone-3000/nam-a2-vulkan-trainer) (GPL-3.0-only), the optional Fast engine. It is built separately by `scripts/build_vulkan_trainer.sh` and runs as its own program in `Contents/Helpers`.
+- [MoltenVK](https://github.com/KhronosGroup/MoltenVK) (Apache-2.0), bundled with the Fast engine.
+- [neural-amp-modeler](https://github.com/sdatkinson/neural-amp-modeler) (MIT) and PyTorch, installed by the app on first run.
