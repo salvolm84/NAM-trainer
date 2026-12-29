@@ -1,0 +1,8 @@
+.build/
+build/
+vendor/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+__pycache__/
+*.pyc
+.DS_Store
